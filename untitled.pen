@@ -1,0 +1,1526 @@
+{
+  "version": "2.10",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 800,
+      "height": 600,
+      "fill": "$surface.primary",
+      "gap": 24,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "tAyA3",
+          "name": "Membership Home",
+          "clip": true,
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#FFF7F2",
+                "position": 0
+              },
+              {
+                "color": "#F6E9E1",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 28,
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "$border.subtle"
+          },
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#7F5D4A12",
+            "offset": {
+              "x": 0,
+              "y": 18
+            },
+            "blur": 36
+          },
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ZYM3o",
+              "name": "status",
+              "width": "fill_container",
+              "height": 62,
+              "padding": [
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "dWrvR",
+                  "name": "time",
+                  "fill": "$foreground.primary",
+                  "content": "9:41",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "hDXHv",
+                  "name": "icons",
+                  "fill": "$foreground.primary",
+                  "content": "● ● ◔",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "9hbI4",
+              "name": "content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                8,
+                20,
+                18,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "PjUPQ",
+                  "name": "header",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ictGc",
+                      "name": "headerText",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "P7y1e",
+                          "name": "welcome",
+                          "fill": "$foreground.primary",
+                          "content": "Luna Beauty Club",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 26,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "opQNH",
+                          "name": "sub",
+                          "fill": "$foreground.secondary",
+                          "content": "Earn glow points with every purchase",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "CfCnF",
+                      "name": "avatar",
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 135,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#E9BDC7",
+                            "position": 0
+                          },
+                          {
+                            "color": "#C9A46A",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "width": 48,
+                      "height": 48
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tfnTg",
+                  "name": "hero",
+                  "width": "fill_container",
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 145,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#402B35",
+                        "position": 0
+                      },
+                      {
+                        "color": "#8D5C6D",
+                        "position": 0.62
+                      },
+                      {
+                        "color": "#DFA7B2",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tahut",
+                      "name": "heroTop",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rgWya",
+                          "name": "tier",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TIt5v",
+                              "name": "tierLabel",
+                              "fill": "#F8E7DB",
+                              "content": "ROSE GOLD MEMBER",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.8
+                            },
+                            {
+                              "type": "text",
+                              "id": "rDLRU",
+                              "name": "member",
+                              "fill": "$foreground.inverse",
+                              "content": "Alya Sofea",
+                              "fontFamily": "Playfair Display",
+                              "fontSize": 22,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "BWCya",
+                          "name": "chip",
+                          "fill": "#FFFFFF22",
+                          "cornerRadius": 999,
+                          "padding": [
+                            8,
+                            12
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nZ5xj",
+                              "name": "chipText",
+                              "fill": "#FFF7F2",
+                              "content": "92% to Platinum",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HI59O",
+                      "name": "pointsWrap",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "RYtmF",
+                          "name": "points",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "OXUrl",
+                              "name": "pointsLabel",
+                              "fill": "#F3E4DA",
+                              "content": "Available points",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "I53YH",
+                              "name": "pointsValue",
+                              "fill": "$foreground.inverse",
+                              "content": "12,480",
+                              "fontFamily": "Playfair Display",
+                              "fontSize": 34,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "aMldp",
+                          "name": "pointsHint",
+                          "fill": "#FFF1E9",
+                          "content": "Worth RM124.80",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kKNzp",
+                  "name": "actions",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "4lsMq",
+                      "name": "collectCard",
+                      "width": "fill_container",
+                      "fill": "$surface.card",
+                      "cornerRadius": 20,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$border.subtle"
+                      },
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "QkUX0",
+                          "name": "collectIcon",
+                          "fill": "$accent.primary",
+                          "content": "✦",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "9o2Hu",
+                          "name": "collectTitle",
+                          "fill": "$foreground.primary",
+                          "content": "Collect",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ssQln",
+                          "name": "collectBody",
+                          "fill": "$foreground.secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "1 point for every RM1 spent on skincare, makeup, and sets.",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qXOD1",
+                      "name": "redeemCard",
+                      "width": "fill_container",
+                      "fill": "$accent.soft",
+                      "cornerRadius": 20,
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "63g36",
+                          "name": "redeemIcon",
+                          "fill": "$accent.plum",
+                          "content": "♡",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "E0mPV",
+                          "name": "redeemTitle",
+                          "fill": "$foreground.primary",
+                          "content": "Redeem",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "7Ylgn",
+                          "name": "redeemBody",
+                          "fill": "$foreground.secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Exchange points for deluxe minis, vouchers, and early access gifts.",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nO6pc",
+                  "name": "sectionHead",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "1oSFf",
+                      "name": "benefitsTitle",
+                      "fill": "$foreground.primary",
+                      "content": "Member privileges",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 22,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PcXeK",
+                      "name": "benefitsTag",
+                      "fill": "$surface.soft",
+                      "cornerRadius": 999,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zyeGX",
+                          "name": "benefitsTagText",
+                          "fill": "$accent.plum",
+                          "content": "Updated today",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "3u9wV",
+                  "name": "benefitsList",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "9hT69",
+                      "name": "benefit1",
+                      "width": "fill_container",
+                      "fill": "$surface.card",
+                      "cornerRadius": 18,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$border.subtle"
+                      },
+                      "gap": 10,
+                      "padding": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "0mIA3",
+                          "name": "b1icon",
+                          "fill": "$accent.rose",
+                          "content": "✿",
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "7Fnu3",
+                          "name": "b1text",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QX6i2",
+                              "name": "b1title",
+                              "fill": "$foreground.primary",
+                              "content": "Birthday facial gift",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "pN3sa",
+                              "name": "b1body",
+                              "fill": "$foreground.secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Unlock a complimentary mini facial set during your birthday month.",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MjXZD",
+                      "name": "benefit2",
+                      "width": "fill_container",
+                      "fill": "$surface.card",
+                      "cornerRadius": 18,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$border.subtle"
+                      },
+                      "gap": 10,
+                      "padding": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hQkpJ",
+                          "name": "b2icon",
+                          "fill": "$accent.primary",
+                          "content": "◌",
+                          "fontFamily": "Inter",
+                          "fontSize": 18,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XUFGd",
+                          "name": "b2text",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t5bhf",
+                              "name": "b2title",
+                              "fill": "$foreground.primary",
+                              "content": "Double-point weekends",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Wt0a9",
+                              "name": "b2body",
+                              "fill": "$foreground.secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Collect points faster every first weekend of the month.",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1ZdF4",
+                  "name": "activity",
+                  "width": "fill_container",
+                  "fill": "$surface.soft",
+                  "cornerRadius": 22,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oO51i",
+                      "name": "activityTitle",
+                      "fill": "$foreground.primary",
+                      "content": "Recent activity",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 22,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iSv42",
+                      "name": "activityRow",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "GPUG9",
+                          "name": "activityLeft",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "0GzH2",
+                              "name": "activityName",
+                              "fill": "$foreground.primary",
+                              "content": "Serum refill purchase",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "IPO35",
+                              "name": "activityMeta",
+                              "fill": "$foreground.secondary",
+                              "content": "Collected 240 points • 12 Mar",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "3KtRq",
+                          "name": "activityPill",
+                          "fill": "$success.soft",
+                          "cornerRadius": 999,
+                          "padding": [
+                            8,
+                            12
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "5sOpO",
+                              "name": "activityPillText",
+                              "fill": "$success.text",
+                              "content": "+240 pts",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uJHeL",
+                      "name": "progress",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "T8vY6",
+                          "name": "progressLabel",
+                          "fill": "$foreground.primary",
+                          "content": "Next reward progress",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "E3au5",
+                          "name": "progressBar",
+                          "width": "fill_container",
+                          "height": 10,
+                          "fill": "#EADDD4",
+                          "cornerRadius": 999,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "m9h5y",
+                              "name": "progressFill",
+                              "width": 220,
+                              "height": "fill_container",
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "rotation": 90,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "#DFA7B2",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "#C9A46A",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "cornerRadius": 999
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "k7pIl",
+                          "name": "progressText",
+                          "fill": "$foreground.secondary",
+                          "content": "820 points until your complimentary velvet pouch",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FPNSd",
+                  "name": "cta",
+                  "width": "fill_container",
+                  "fill": "$foreground.primary",
+                  "cornerRadius": 999,
+                  "padding": [
+                    16,
+                    18
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "geTDr",
+                      "name": "ctaTextWrap",
+                      "layout": "vertical",
+                      "gap": 3,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qDLZd",
+                          "name": "ctaTitle",
+                          "fill": "$foreground.inverse",
+                          "content": "Redeem your glow",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "rFnUl",
+                          "name": "ctaSub",
+                          "fill": "#EEDFD5",
+                          "content": "Use points on your next order",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "aUJsP",
+                      "name": "ctaArrow",
+                      "fill": "$accent.primary",
+                      "content": "→",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "a09xj",
+          "name": "Redeem Details",
+          "clip": true,
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "$surface.primary",
+                "position": 0
+              },
+              {
+                "color": "#F6E8DF",
+                "position": 1
+              }
+            ]
+          },
+          "cornerRadius": 28,
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "$border.subtle"
+          },
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#7F5D4A10",
+            "offset": {
+              "x": 0,
+              "y": 16
+            },
+            "blur": 28
+          },
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "T8ivg",
+              "name": "status",
+              "width": "fill_container",
+              "height": 62,
+              "padding": [
+                18,
+                20,
+                10,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Frebm",
+                  "name": "time",
+                  "fill": "$foreground.primary",
+                  "content": "9:41",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "n7flO",
+                  "name": "statusIcons",
+                  "fill": "$foreground.primary",
+                  "content": "􀙇 􀛨 100%",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NuzaA",
+              "name": "content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                4,
+                20,
+                14,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "WYbNV",
+                  "name": "header",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "22poN",
+                      "name": "backChip",
+                      "width": 36,
+                      "height": 36,
+                      "fill": "#F7E9E3",
+                      "cornerRadius": 18,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$border.subtle"
+                      },
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "ZxzGj",
+                          "name": "backIcon",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "arrow_back_ios_new",
+                          "iconFontFamily": "Material Symbols Rounded",
+                          "fill": "$foreground.primary"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UziNf",
+                      "name": "headerText",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8B9OF",
+                          "name": "eyebrow",
+                          "fill": "$accent.primary",
+                          "content": "Beauty Circle",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "letterSpacing": 0.6
+                        },
+                        {
+                          "type": "text",
+                          "id": "ZGfjS",
+                          "name": "title",
+                          "fill": "$foreground.primary",
+                          "content": "Redeem Reward",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ItJUI",
+                      "name": "spacer",
+                      "opacity": 0,
+                      "width": 36,
+                      "height": 36,
+                      "cornerRadius": 18
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VxmMA",
+                  "name": "hero",
+                  "width": "fill_container",
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 135,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#FFF7F1",
+                        "position": 0
+                      },
+                      {
+                        "color": "#F1D8D0",
+                        "position": 0.72
+                      },
+                      {
+                        "color": "#E8CDAE",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 24,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#EAD6C5"
+                  },
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#7F5D4A14",
+                    "offset": {
+                      "x": 0,
+                      "y": 14
+                    },
+                    "blur": 26
+                  },
+                  "layout": "vertical",
+                  "gap": 10,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "1R1Gz",
+                      "name": "heroTop",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MgmDq",
+                          "name": "heroCopy",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "9D0n4",
+                              "name": "heroTag",
+                              "fill": "$accent.plum",
+                              "content": "LUXURY PICK",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "700",
+                              "letterSpacing": 0.9
+                            },
+                            {
+                              "type": "text",
+                              "id": "XEyhO",
+                              "name": "heroName",
+                              "fill": "$foreground.primary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Rose Renewal Elixir",
+                              "lineHeight": 1.1,
+                              "fontFamily": "Inter",
+                              "fontSize": 20,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "o9JLz",
+                              "name": "heroMeta",
+                              "fill": "$foreground.secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Velvet glow serum with peony stem cells and silk oils.",
+                              "lineHeight": 1.25,
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DvUDb",
+                          "name": "productArt",
+                          "width": 68,
+                          "height": 92,
+                          "fill": "#F8EFE7",
+                          "cornerRadius": 20,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 1,
+                            "fill": "#E6D5C6"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": [
+                                10,
+                                10,
+                                12,
+                                12
+                              ],
+                              "id": "JC0wo",
+                              "x": 19,
+                              "y": 14,
+                              "name": "bottle",
+                              "fill": {
+                                "type": "gradient",
+                                "gradientType": "linear",
+                                "enabled": true,
+                                "rotation": 180,
+                                "size": {
+                                  "height": 1
+                                },
+                                "colors": [
+                                  {
+                                    "color": "#B88458",
+                                    "position": 0
+                                  },
+                                  {
+                                    "color": "#E7C998",
+                                    "position": 0.45
+                                  },
+                                  {
+                                    "color": "#8C5A3C",
+                                    "position": 1
+                                  }
+                                ]
+                              },
+                              "width": 30,
+                              "height": 61
+                            },
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 6,
+                              "id": "gQSWp",
+                              "x": 24,
+                              "y": 7,
+                              "name": "cap",
+                              "fill": "#5B4338",
+                              "width": 20,
+                              "height": 14
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "u0ntz",
+                      "name": "heroBottom",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "6hblx",
+                          "name": "pointsPill",
+                          "fill": "#FFF8F0",
+                          "cornerRadius": 16,
+                          "layout": "vertical",
+                          "gap": 1,
+                          "padding": [
+                            6,
+                            10
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lv12C",
+                              "name": "pointsLabel",
+                              "fill": "$foreground.secondary",
+                              "content": "Your balance",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Ydb5A",
+                              "name": "pointsValue",
+                              "fill": "$foreground.primary",
+                              "content": "4,860 pts",
+                              "fontFamily": "Inter",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "DGcLy",
+                          "name": "priceNote",
+                          "fill": "$accent.plum",
+                          "content": "Redeem from 1,200 pts",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "b1eRr",
+                  "name": "section",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Dtq5L",
+                      "name": "sectionLabel",
+                      "fill": "$foreground.primary",
+                      "content": "Choose your redemption",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1bsfO",
+                      "name": "options",
+                      "width": "fill_container",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "9aqwH",
+                          "name": "opt1",
+                          "width": "fill_container",
+                          "fill": "#FFF6F0",
+                          "cornerRadius": 18,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 1,
+                            "fill": "#E6CFC2"
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": 10,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JTS8T",
+                              "name": "opt1Pts",
+                              "fill": "$foreground.primary",
+                              "content": "1,200 pts",
+                              "fontFamily": "Inter",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "oCIOB",
+                              "name": "opt1Desc",
+                              "fill": "$foreground.secondary",
+                              "content": "Travel mini",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hDZxZ",
+                          "name": "opt2",
+                          "width": "fill_container",
+                          "fill": {
+                            "type": "gradient",
+                            "gradientType": "linear",
+                            "enabled": true,
+                            "rotation": 180,
+                            "size": {
+                              "height": 1
+                            },
+                            "colors": [
+                              {
+                                "color": "#D7B47A",
+                                "position": 0
+                              },
+                              {
+                                "color": "#F4E2C5",
+                                "position": 1
+                              }
+                            ]
+                          },
+                          "cornerRadius": 18,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 1,
+                            "fill": "#C9A46A"
+                          },
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": 10,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZlEZN",
+                              "name": "opt2Pts",
+                              "fill": "#3A2C25",
+                              "content": "2,400 pts",
+                              "fontFamily": "Inter",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "8PVoz",
+                              "name": "opt2Desc",
+                              "fill": "#5C4637",
+                              "content": "Full-size reward",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SqDAX",
+                  "name": "perks",
+                  "width": "fill_container",
+                  "fill": "$surface.soft",
+                  "cornerRadius": 16,
+                  "gap": 8,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "mQBvD",
+                      "name": "perkIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "workspace_premium",
+                      "iconFontFamily": "Material Symbols Rounded",
+                      "fill": "$accent.primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "k0z0a",
+                      "name": "perkText",
+                      "fill": "$foreground.secondary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Members redeeming today also receive complimentary gift wrap.",
+                      "lineHeight": 1.25,
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WFX8q",
+                  "name": "ctaWrap",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Bg1ID",
+                      "name": "ctaMeta",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "eIkfS",
+                          "name": "ctaMetaLabel",
+                          "fill": "$foreground.secondary",
+                          "content": "Total redemption",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "YQL8R",
+                          "name": "ctaMetaValue",
+                          "fill": "$foreground.primary",
+                          "content": "2,400 pts",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "o8xjn",
+                      "name": "cta",
+                      "width": "fill_container",
+                      "height": 50,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#8A6150",
+                            "position": 0
+                          },
+                          {
+                            "color": "#C9A46A",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 20,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#7F5D4A18",
+                        "offset": {
+                          "x": 0,
+                          "y": 10
+                        },
+                        "blur": 18
+                      },
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "67g7t",
+                          "name": "ctaText",
+                          "fill": "$foreground.inverse",
+                          "content": "Redeem Now",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "accent.plum": {
+      "type": "color",
+      "value": "#8D5C6D"
+    },
+    "accent.primary": {
+      "type": "color",
+      "value": "#C9A46A"
+    },
+    "accent.rose": {
+      "type": "color",
+      "value": "#DFA7B2"
+    },
+    "accent.soft": {
+      "type": "color",
+      "value": "#F3D9DF"
+    },
+    "border.subtle": {
+      "type": "color",
+      "value": "#E9D9CC"
+    },
+    "foreground.inverse": {
+      "type": "color",
+      "value": "#FFF9F4"
+    },
+    "foreground.primary": {
+      "type": "color",
+      "value": "#332722"
+    },
+    "foreground.secondary": {
+      "type": "color",
+      "value": "#7B675C"
+    },
+    "success.soft": {
+      "type": "color",
+      "value": "#E5F1EA"
+    },
+    "success.text": {
+      "type": "color",
+      "value": "#507562"
+    },
+    "surface.card": {
+      "type": "color",
+      "value": "#FFFDFC"
+    },
+    "surface.primary": {
+      "type": "color",
+      "value": "#FFF9F4"
+    },
+    "surface.soft": {
+      "type": "color",
+      "value": "#F8EFE7"
+    }
+  }
+}
